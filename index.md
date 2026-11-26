@@ -263,7 +263,7 @@ cited on the page.
 - [secure-command-options](concepts/secure-command-options.md) — Secure command options are the `[conditions]` bracket syntax accepted by secure slash commands (`/cast`, `/use`, `/focus`, `/target`, `/stopmacro`, and others). (versions: unstated on page; sources: 2)
 - [versions](concepts/versions.md) — Retail, Classic Era, Cataclysm Classic, and WoW Forever run different macro vocabularies on top of one shared core. (versions: [retail, classic-era, cata-classic, forever]; sources: 2)
 
-## Patterns (`patterns/` — 13 pages)
+## Patterns (`patterns/` — 14 pages)
 
 - [cancelaura-toggle](patterns/cancelaura-toggle.md) — Normal press casts Ice Block; Shift-press cancels the Ice Block aura early so you can act again. (versions: ["Retail", "Classic Era", "Cataclysm Classic"]; sources: 2)
 - [castsequence-opener](patterns/castsequence-opener.md) — Each press casts the next spell in the list: Judgement, then Crusader Strike, then Judgement. (versions: ["Retail", "Classic Era", "Cataclysm Classic"]; sources: 2)
@@ -271,6 +271,7 @@ cited on the page.
 - [focus-interrupt](patterns/focus-interrupt.md) — Interrupts the focus target when it is hostile and alive; otherwise interrupts the current target under the same conditions. (versions: ["Retail", "Cataclysm Classic"]; sources: 3)
 - [focus-set-and-cc](patterns/focus-set-and-cc.md) — Alt-mouseover sets a new focus; otherwise the first press keeps an existing focus or stores the current target. (versions: ["Retail", "Cataclysm Classic"]; sources: 3)
 - [harm-help-dual](patterns/harm-help-dual.md) — One button nukes enemies and heals allies: Moonfire on a hostile mouseover or target, Regrowth on a friendly mouseover or target. (versions: ["Retail", "Classic Era", "Cataclysm Classic"]; sources: 3)
+- [hunter-aspect-dance](patterns/hunter-aspect-dance.md) — One button runs the Hunter aspect rotation: Hawk by default with dismount, Shift-Cheetah outdoors out of combat, Ctrl-Monkey for melee range. (versions: ["Classic Era", "Forever"]; sources: 5)
 - [modifier-focus-sheep](patterns/modifier-focus-sheep.md) — Normal press Polymorphs the current target; Shift-press Polymorphs the focus target instead. (versions: ["Retail", "Cataclysm Classic"]; sources: 3)
 - [mouseover-heal](patterns/mouseover-heal.md) — Casts Regrowth on the mouseover target when it is friendly and alive, else on the current target when friendly and alive, else on yourself. (versions: ["Retail", "Classic Era", "Cataclysm Classic"]; sources: 3)
 - [pet-attack-follow](patterns/pet-attack-follow.md) — Sends the pet to attack the mouseover enemy (or current target as fallback). (versions: ["Retail", "Classic Era", "Cataclysm Classic"]; sources: 2)

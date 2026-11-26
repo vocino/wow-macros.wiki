@@ -94,3 +94,14 @@ Append-only chronology. Prefix: `## [YYYY-MM-DD] verb | Title`.
   validity unconfirmed; `@pet`/`@party`/`@arena` tokens unverified;
   Forever `[spec:]`/`[talent:]`/rank syntax contradictory sources;
   all 13 patterns `tested_in_game: false` (no game client available).
+
+## [2026-11-25] query | Hunter aspect dance (Hawk/Cheetah/Monkey + dismount)
+
+- New pattern `patterns/hunter-aspect-dance.md` (230 chars, Classic Era +
+  Forever, `tested_in_game: false`): plain press dismounts into Hawk,
+  Shift-press Cheetahs outdoors out of combat, Ctrl-press Monkeys for
+  melee. Cheetah daze (4 sec when struck) and one-aspect-at-a-time
+  confirmed via Classic spell data (wowhead spell 5118), added as a
+  source. Range cannot be tested by any conditional, so Monkey stays a
+  manual modifier; mounting stays on its own keybind.
+- Updated `index.md` catalog (14 patterns) for the new page.
